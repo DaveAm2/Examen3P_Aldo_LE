@@ -1,0 +1,194 @@
+/* TEMA OSCURO & NEÓN */
+
+:root {
+    --color-primary: #00e676;
+    --color-primary-dark: #00c853;
+    --color-secondary: #00b0ff;
+
+    --color-bg-body: #121212;
+    --color-bg-surface: #1e1e1e;
+    --color-bg-surface-2: #2d2d2d;
+
+    --color-text-main: #e0e0e0;
+    --color-text-muted: #a0a0a0;
+}
+
+/* Configuración base del cuerpo */
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--color-bg-body);
+    color: var(--color-text-main);
+}
+
+/* OVERRIDES DE BOOTSTRAP (Modo Oscuro) */
+.bg-white {
+    background-color: var(--color-bg-surface) !important;
+    color: var(--color-text-main) !important;
+    border-bottom: 1px solid #333;
+}
+
+.bg-light {
+    background-color: var(--color-bg-surface-2) !important;
+    color: var(--color-text-main) !important;
+}
+
+.text-dark {
+    color: var(--color-text-main) !important;
+}
+
+.text-muted {
+    color: var(--color-text-muted) !important;
+}
+
+/* Barra de Navegación (NAVBAR) */
+.navbar-brand {
+    color: var(--color-primary) !important;
+    /* Nombre en verde neón */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 800;
+    text-shadow: 0 0 10px rgba(0, 230, 118, 0.3);
+}
+
+/* Enlaces del menú */
+.navbar-light .navbar-nav .nav-link {
+    color: var(--color-text-main);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--color-primary) !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Componentes Personalizados */
+
+/* Botones Principales (Verde Neón) */
+.btn-primary-custom {
+    background-color: var(--color-primary);
+    color: #000;
+    border: none;
+    font-weight: 700;
+    box-shadow: 0 0 15px rgba(0, 230, 118, 0.4);
+    /* Resplandor neón */
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: #fff;
+    /* Blanco al pasar el mouse */
+    color: var(--color-primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(0, 230, 118, 0.6);
+}
+
+/* Botones Secundarios (Borde) */
+.btn-outline-dark {
+    color: var(--color-text-main);
+    border-color: var(--color-text-main);
+}
+
+.btn-outline-dark:hover {
+    background-color: var(--color-text-main);
+    color: #000;
+}
+
+/* Etiquetas */
+.badge.bg-light.text-dark,
+.custom-badge {
+    background-color: rgba(0, 230, 118, 0.1) !important;
+    color: var(--color-primary) !important;
+    border: 1px solid var(--color-primary) !important;
+}
+
+/* Foto de Perfil */
+.profile-img-container {
+    position: relative;
+    /* Asegura que el marco se posicione relativo a la foto */
+    display: inline-block;
+    /* Ajusta el contenedor al tamaño de la imagen */
+    padding: 10px;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.profile-img-container:hover {
+    transform: rotate(3deg) scale(1.02);
+    /* Animación */
+    cursor: pointer;
+}
+
+.profile-img-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 3px solid var(--color-primary);
+    /* Marco Verde */
+    border-radius: 35px;
+    z-index: -1;
+    opacity: 1;
+}
+
+.profile-img {
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    display: block;
+    /* Elimina espacios extraños debajo de la imagen */
+}
+
+/* Tarjetas de Proyecto (Cards) */
+.project-card {
+    background-color: var(--color-bg-surface);
+    border: 1px solid #333;
+    /* Borde sutil */
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--color-primary);
+    /* Borde verde al pasar el mouse */
+    box-shadow: 0 10px 40px rgba(0, 230, 118, 0.15) !important;
+}
+
+.project-card .card-title {
+    color: var(--color-primary);
+}
+
+/* Formulario de Contacto */
+.contact-card {
+    background-color: var(--color-bg-surface);
+    border: 1px solid #333;
+    border-top: 5px solid var(--color-primary);
+}
+
+/* Inputs del formulario */
+.form-control {
+    background-color: var(--color-bg-surface-2);
+    border: 1px solid #444;
+    color: var(--color-text-main);
+}
+
+.form-control:focus {
+    background-color: var(--color-bg-surface-2);
+    border-color: var(--color-primary);
+    color: #fff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 230, 118, 0.25);
+}
+
+/* Footer */
+footer.bg-dark {
+    background-color: #000 !important;
+    border-top: 1px solid #333;
+}
